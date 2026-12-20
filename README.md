@@ -112,7 +112,7 @@ A curated list of resources related to complex systems, the scientific field stu
 - [Awesome Network Analysis](https://github.com/briatte/awesome-network-analysis) - Resources for analysis of network data.
 - [Complexity Explained](https://complexityexplained.github.io) - Interactive educational website.
 - [Teach Yourself Systems](https://teachyourselfsystems.com/) - Interactive course on systems thinking, feedback loops and emergence.
-- 
+
 ## Books
 
 - [Wiener, N. (2016). Cybernetics or control and communication in the animal and the machine.](https://worldcat.org/en/title/1155181636) - The book introduced the term cybernetics to describe a self-regulation mechanism.
