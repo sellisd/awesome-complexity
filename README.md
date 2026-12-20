@@ -91,6 +91,7 @@ A curated list of resources related to complex systems, the scientific field stu
 ### Freely to use or open source
 
 - [NetLogo](https://ccl.northwestern.edu/netlogo/) - Multi-agent modeling environment based on the LOGO language. It comes with a very large library of toy models.
+- [Mesa](https://github.com/projectmesa/mesa) - Agent-based modeling framework in Python.
 - [Simulus](https://simulus.readthedocs.io/en/latest/) - ABM library in Python.
 - [Swarm](http://www.swarm.org/wiki/Swarm_main_page) - A platform for agent-based models written in Objective-C, models are coded in Java or Objective-C.
 - [Repast](https://repast.github.io/) - Agent-based modeling and simulation platforms, models coded in C++ and Java.
