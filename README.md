@@ -74,7 +74,6 @@ A curated list of resources related to complex systems, the scientific field stu
 - [Elementary cellular automaton](https://en.wikipedia.org/wiki/Elementary_cellular_automaton) - One-dimensional cellular automata.
   - [All 256 elementary rules in the browser](https://neuralcosmology.com/en/experiments/cc-comp-rule110) - Interactive explorer, Rule 110 by default.
   - [CA2026](https://github.com/Kypaku/cellular-automata-explorer) - Program for researching one-dimensional automata beyond the elementary rules: more states and wider neighbourhoods, batch scans that tag rule behaviour. Runs in the browser.
-  - [Teach Yourself Systems: Elementary Cellular Automata](https://teachyourselfsystems.com/examples/elementary-ca) - Browser simulator that compares Rules 30, 90 and 110 from the same starting cell, with a rule table for trying all 256 elementary rules.
 - [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) - Two-dimensional cellular automaton with emergent life-like patterns.
   - [ConwayLife](http://www.conwaylife.com/) - Community for game-of-life and similar simulations.
   - [golly](http://golly.sourceforge.net/) - State-of-the-art simulator.
@@ -112,7 +111,8 @@ A curated list of resources related to complex systems, the scientific field stu
 - [Stanford Complexity Group](https://www.youtube.com/user/StanfordComplexity/videos) - YouTube channel with videos from the group's events.
 - [Awesome Network Analysis](https://github.com/briatte/awesome-network-analysis) - Resources for analysis of network data.
 - [Complexity Explained](https://complexityexplained.github.io) - Interactive educational website.
-
+- [Teach Yourself Systems](https://teachyourselfsystems.com/) - Interactive course on systems thinking, feedback loops and emergence.
+- 
 ## Books
 
 - [Wiener, N. (2016). Cybernetics or control and communication in the animal and the machine.](https://worldcat.org/en/title/1155181636) - The book introduced the term cybernetics to describe a self-regulation mechanism.
