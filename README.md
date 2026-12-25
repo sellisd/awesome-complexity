@@ -98,6 +98,7 @@ A curated list of resources related to complex systems, the scientific field stu
 - [MASON](https://cs.gmu.edu/~eclab/projects/mason/) - Multiagent simulation library core in Java.
 - [HASH](https://hash.ai/) - Graph and agent simulation platform.
 - [Hybrid Automata Library](https://github.com/MathOnco/HAL) - Java library for hybrid modeling combining agent-based and partial-differential equation components. 
+- [Q-NSAI Constraint Bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency Rust QUBO geometric annealing optimizer for multi-agent task allocation and deterministic neuro-symbolic safety-envelope verifier.
 
 ### Proprietary
 
