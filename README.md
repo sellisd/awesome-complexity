@@ -113,6 +113,7 @@ A curated list of resources related to complex systems, the scientific field stu
 - [Awesome Network Analysis](https://github.com/briatte/awesome-network-analysis) - Resources for analysis of network data.
 - [Complexity Explained](https://complexityexplained.github.io) - Interactive educational website.
 - [Teach Yourself Systems](https://teachyourselfsystems.com/) - Interactive course on systems thinking, feedback loops and emergence.
+- [What Is Convergence?](https://perrinyong.com/en/notes/what-is-convergence/) - Visual guide comparing convergence, attractors, and divergence across mathematical limits, biological evolution, and feedback systems.
 
 ## Books
 
